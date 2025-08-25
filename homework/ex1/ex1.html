@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grid Example</title>
+  <style>
+    body {
+      margin: 40px;
+    }
+
+    .wrapper {
+      display: grid;
+      grid-template-columns: repeat(6, 100px); /* now we really have 8 columns */
+      grid-auto-rows: 100px; /* each row height */
+      gap: 10px;
+      justify-content: center;
+      background-color: aquamarine;
+    }
+
+    .box {
+      background-color: rgb(52, 208, 216);
+      border: 2px solid black;
+      font-size: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;   
+      align-items: flex-start;
+    }
+
+    .A {
+      grid-column: 1 / span 8; 
+      background-color: rgb(216, 216, 12);
+    }
+
+    .B {
+      grid-column: 1 / span 3;
+      background-color: rgb(216, 12, 216);
+    }
+
+    .C {
+      grid-column: 4 / span 5;
+      background-color: rgb(12, 216, 12);
+    }
+
+    .D {
+      grid-column: 1 / span 8;
+      background-color: rgb(216, 112, 12);
+    }
+
+    .E {
+      grid-column: 1 / span 3;
+      background-color: rgb(12, 112, 216);
+    }
+
+    .F {
+      grid-column: 4 / span 5;
+      background-color: rgb(112, 216, 12);
+    }
+    .g {
+      grid-column: 1 / span 3;
+      background-color: rgb(216, 12, 112);
+    }
+    .h {
+      grid-column: 4 / span 5;
+      background-color: rgb(12, 216, 112);
+    }
+    .i {
+      grid-column: 1 / span 3;
+      background-color: rgb(112, 12, 216);
+    }
+    .j {
+      grid-column: 4 / span 5;
+      background-color: rgb(216, 216, 112);
+    }
+    .k {
+      grid-column: 1 / span 3;
+      background-color: rgb(112, 216, 216);
+    }
+    .l {
+      grid-column: 4 / span 5;
+      background-color: rgb(216, 112, 216);
+    }
+    .m {
+      grid-column: 1 / span 8;
+      background-color: rgb(200, 100, 50);
+    }
+    .n {
+      grid-column: 1 / span 8;
+      background-color: rgb(50, 100, 200);
+    }
+    button {
+      cursor: pointer;
+      align-self: flex-end;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="box A", style="display: flex;align-items: center;">Create Account</div>
+    <div class="box B">
+        <label for="username" style="font-size: 70%;">First name*</label>
+        <input type="text" id="username" name="username ", placeholder="First name", required>
+    </div>
+    <div class="box C">
+        <label for="username" style="font-size: 70%;">Last name*</label>
+        <input type="text" id="username" name="username ", placeholder="Last name", required>
+    </div>
+    <div class="box D">
+        <label for="email" style="font-size: 70%;">Email*</label>
+        <input type="email" id="email" name="email", placeholder="Email", required>
+    </div>
+    <div class="box E">
+        <label for="password" style="font-size: 70%;">Password*</label>
+        <input type="password" id="password" name="password", placeholder="Password", required>
+    </div>
+    <div class="box F">
+        <label for="confirm_password" style="font-size: 70%;">Confirm Password*</label>
+        <input type="password" id="confirm_password" name="confirm_password", placeholder="Confirm Password", required>
+    </div>
+    <div class="box g">
+        <label for="Gender", style="font-size: 75%;">Gender</label>
+        <form>
+            <label style="font-size: 70%;"><input type="radio", name="Gender", value="male">Male</label>
+            <label style="font-size: 70%;"><input type="radio", name="Gender", value="female">female</label>
+        </form>
+    </div>
+    <div class="box h"> 
+        <label for="Hobies", style="font-size: 75%;">Hobbies</label>
+        <form>
+            <label style="font-size: 70%;"><input type="radio", name="hobbies", value="music">Music</label>
+            <label style="font-size: 70%;"><input type="radio", name="hobbies", value="sport">Sports</label>
+            <label style="font-size: 70%;"><input type="radio", name="hobbies", value="travel">travel</label>
+            <label style="font-size: 70%;"><input type="radio", name="hobbies", value="movies">movies</label>
+        </form></div>
+    <div class="box i">
+        <label for="source", style="font-size: 75%;">Source of Income</label>
+        <form>
+            <select name="source" id="source" style="font-size: 70%;">
+                <option value="salary">Salary</option>
+                <option value="business">Business</option>
+                <option value="investment">Investment</option>
+                <option value="other">Other</option>
+            </select>
+    </div>
+    <div class="box j">
+        <label for="Income", style="font-size: 75%;">Income Range</label>
+          <div style="display: flex; align-items: center; gap: 10px;">
+              <input type="range" id="Income" name="Income" min="0" max="100000" step="1000" style="width: 80%;">
+              <span id="incomeValue" style="font-size: 70%;">0$</span>
+          </div>
+
+    </div>  
+    <div class="box k">
+        <label for="Upload Photo", style="font-size: 75%;">Upload Photo, required</label>
+        <input type="file" id="photo" name="photo" accept="image/*" style="font-size: 70%;">
+    </div>
+    <div class="box l">
+        <label for="age", style="font-size: 75%;">Age</label>
+        <input type="number" id="age" name="age" min="0" max="120" style="font-size: 70%; width: 80%;">
+    </div>
+    <div class="box m">
+        <label for="bio", style="font-size: 75%;">Bio</label>
+        <textarea id="bio" name="bio" rows="1" style="font-size: 70%; width: 99%;" placeholder="Tell us about yourself..."></textarea>
+    </div>
+    <div class="box n">
+        <button type="submit" style="font-size: 70%;
+        color:rgb(12, 12, 12);
+        background-color: aqua;
+        padding: 10px;
+        width: 20%;">Create</button>
+
+    </div>
+  </div>
+</body>
+</html>

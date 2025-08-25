@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+     .container {
+        display: grid;
+        grid-template-columns: repeat(6, 100px);
+        grid-auto-rows: 100px;
+        gap: 10px;
+        justify-content: center;
+        background-color: aquamarine;
+        margin: 40px;}
+    .item {
+        background-color: rgb(52, 208, 216);
+        border: 2px solid black;
+        font-size: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .item-1 { background-color: rgb(216, 216, 12);
+    grid-column: 1 / span 6; }
+    .item-2{
+        background-color: aqua;
+        grid-column:1/span 2;
+        grid-row:2/span 2;   
+    }
+    .item-3{
+        background-color: aquamarine;
+        grid-column: 3/span 2 ;
+    }
+    .item-4{
+        background-color: blueviolet;
+        grid-column: 5/span 2;
+    }
+    .item-5{
+        background-color: blue;
+        grid-column: 3/ span 4;
+    }
+    .item-6{
+        background-color: brown;
+        grid-column: 1/span 6;
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="item item-1">1</div>
+        <div class="item item-2">2</div>
+        <div class="item item-3">3</div>
+        <div class="item item-4">4</div>
+        <div class="item item-5">5</div>
+        <div class="item item-6">6</div>
+        
+    </div>
+</body>
+</html>

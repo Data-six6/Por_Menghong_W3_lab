@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .contianer{
+        width: 50%;
+        margin: 50px auto;
+        padding: 20px;
+        background-color: rgb(52, 208, 216);
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    button{
+        background-color: rgb(216, 216, 12);
+        color: rgb(151, 38, 38);
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        margin: 20px;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: bold;
+        transition: background-color 0.3s, color 0.3s;
+        text-align: center;
+    }
+    form{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+
+</style>
+<body style="background-color: rgb(8, 169, 78);">
+    <div class="contianer">
+        <h1 style=" background-color: rgb(216, 216, 12);
+               text-align:center;
+               font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+               "> Registered Form</h1>
+    <form action="/html/week3/ex.html" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" minlength="5" maxlength="15" required placeholder="Enter name"><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required placeholder="Enter email"><br><br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required placeholder="enter password"><br><br>
+        <label for="confirm-password">Confirm Password:</label>
+        <input type="password" id="confirm-password" name="confirm-password" required placeholder="Enter password"><br><br>
+        <label for="Gender"> Gender</label>
+        <select id="gender" >
+            <option value="none">none</option>
+            <option value="male">Male</option>
+            <option value="famale">famale</option>
+        </select>
+        <button type="submit">Start</button>
+        <button type="reset">Reset</button>
+        <p style="color: red;">*Please fill out all fields before submitting.</p>
+        <p style="color: green;">*Your information will be kept confidential.</p>
+    </form> 
+    </div>
+    
+</body>
+</html>
